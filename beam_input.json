@@ -1,0 +1,21 @@
+{
+  "support": "simply_supported",
+  "length_m": 6.0,
+  "material": "Steel S355",
+  "section": {
+    "type": "Rectangle",
+    "width_mm": 150,
+    "height_mm": 300
+  },
+  "udl_kn_per_m": 10,
+  "point_loads": [
+    [
+      25,
+      2.5
+    ],
+    [
+      15,
+      4.5
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+<!doctype html><meta charset='utf-8'><title>BeamHeat report</title><style>body{font-family:system-ui,sans-serif;max-width:820px;margin:2em auto;color:#222}table{border-collapse:collapse;margin:1em 0}td,th{border:1px solid #bbb;padding:4px 10px;text-align:left}small{color:#666}</style><h1>Beam design report</h1><p>simply supported, span 6 m, Steel S355, section Rectangle(width_mm=150, height_mm=300)</p><h2>Design summary</h2><table><tr><td>Section mass (kg/m)</td><td>353.25</td></tr><tr><td>Self-weight (kN/m)</td><td>3.464</td></tr><tr><td>Max moment, service (kN·m)</td><td>104.739</td></tr><tr><td>Max deflection, service (mm)</td><td>5.385</td></tr><tr><td>Factor of safety, service</td><td>7.626</td></tr><tr><td>Strength (ULS) result</td><td>PASS</td></tr><tr><td>Deflection (SLS) result, L/360</td><td>PASS</td></tr></table><h2>Load combinations</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Load (kN/m)</th>
+      <th>Max moment (kN·m)</th>
+      <th>Max deflection (mm)</th>
+      <th>Max stress (MPa)</th>
+    </tr>
+    <tr>
+      <th>Combination</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Dead only (SLS)</th>
+      <td>8.0</td>
+      <td>36.0</td>
+      <td>1.905</td>
+      <td>16.0</td>
+    </tr>
+    <tr>
+      <th>Dead + live (SLS)</th>
+      <td>20.0</td>
+      <td>90.0</td>
+      <td>4.762</td>
+      <td>40.0</td>
+    </tr>
+    <tr>
+      <th>Dead + live (ULS, placeholder 1.35/1.5)</th>
+      <td>28.8</td>
+      <td>129.6</td>
+      <td>6.857</td>
+      <td>57.6</td>
+    </tr>
+  </tbody>
+</table><p><small>Educational tool. Verify with the applicable code and a qualified engineer.</small></p>
